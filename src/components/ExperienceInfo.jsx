@@ -29,6 +29,7 @@ const experienceFields = [
 function ExperienceInfo() {
     return (
         <fieldset>
+            <legend>Experience</legend>
             {
                 experienceFields.map(
                     (field) => (

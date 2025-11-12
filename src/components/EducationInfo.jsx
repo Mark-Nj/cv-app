@@ -21,6 +21,7 @@ const eduactionInfo = [
 function EducationInfo() {
     return (
         <fieldset>
+            <legend>Education</legend>
             {
                 eduactionInfo.map((info) => (
                 <div key={info.name}>

@@ -24,6 +24,7 @@ export default function PersonalInfo() {
     
     return (
         <fieldset>
+            <legend>Personal Info</legend>
             {personalInfo.map(
                 (info) => (<div key={info.name}>
                     <label htmlFor={info.name}>{info.label  + ': '}</label>
