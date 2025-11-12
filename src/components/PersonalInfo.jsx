@@ -23,13 +23,13 @@ export default function PersonalInfo() {
 
     
     return (
-        <form>
+        <div>
             {personalInfo.map(
                 (info) => (<div key={info.name}>
                     <label htmlFor={info.name}>{info.label  + ': '}</label>
                     <input id={info.name} name={info.name} type={info.type} placeholder={info.placeHolder}/>
                 </div>)
                 )}
-        </form>
+        </div>
     );
 }

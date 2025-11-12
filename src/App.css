@@ -1,0 +1,14 @@
+form {
+    margin: auto;
+    border: 1px solid black;
+    width: 90%;
+    padding: 2%;
+    box-shadow: 1px 2px 3px 3px grey;
+    border-radius: 20px;
+}
+
+@media screen and (min-width: 600px) {
+    form {
+        width: 500px;
+    }
+}
