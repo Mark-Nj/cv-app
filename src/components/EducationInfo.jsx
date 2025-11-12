@@ -20,7 +20,7 @@ const eduactionInfo = [
 
 function EducationInfo() {
     return (
-        <div>
+        <fieldset>
             {
                 eduactionInfo.map((info) => (
                 <div key={info.name}>
@@ -29,7 +29,7 @@ function EducationInfo() {
                 </div>
                 ))
             }
-        </div>
+        </fieldset>
     );
 }
 

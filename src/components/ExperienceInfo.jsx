@@ -28,7 +28,7 @@ const experienceFields = [
 
 function ExperienceInfo() {
     return (
-        <div>
+        <fieldset>
             {
                 experienceFields.map(
                     (field) => (
@@ -39,7 +39,7 @@ function ExperienceInfo() {
                     )
                 )
             }
-        </div>
+        </fieldset>
     );
 }
 
