@@ -33,7 +33,7 @@ function ExperienceInfo() {
                 experienceFields.map(
                     (field) => (
                         <div key={field.name}>
-                            <label htmlFor={field.name}>{field.label}</label>
+                            <label htmlFor={field.name}>{field.label + ": "}</label>
                             <input type={field.type} id={field.name}/>
                         </div>
                     )

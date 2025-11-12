@@ -24,9 +24,10 @@ function EducationInfo() {
             {
                 eduactionInfo.map((info) => (
                 <div key={info.name}>
-                    <label htmlFor={info.name}>{info.label}</label>
+                    <label htmlFor={info.name}>{info.label + ": "}</label>
                     <input name={info.name} id={info.name} type={info.type}/>
-                </div>))
+                </div>
+                ))
             }
         </div>
     );
